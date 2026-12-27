@@ -22,6 +22,9 @@
 | [**Aircraft-Problem-Diagnosis-Decision-Support**](https://github.com/bayojuvikas/Aircraft-Problem-Diagnosis-Decision-Support) | Decision-support system for diagnosing aircraft maintenance issues. | Python, Decision Support |
 | [**smart-clipboard-transformer**](https://github.com/bayojuvikas/smart-clipboard-transformer) | Developer productivity tool for instant clipboard text transformation. | JavaScript |
 | [**ecommerce-app-python**](https://github.com/bayojuvikas/ecommerce-app-python) | Full-featured e-commerce web application (E-comXpress). | Python, Flask, Bootstrap 5 |
+| [**n8n-deep-research-agent**](https://github.com/bayojuvikas/n8n-deep-research-agent) | Multi-step AI deep research automation workflow. | n8n, AI Agents |
+| [**n8n-analyze-structured-data**](https://github.com/bayojuvikas/n8n-analyze-structured-data) | Automated structured data analysis and transformation workflow. | n8n, Automation |
+| [**n8n-summarize-workflow**](https://github.com/bayojuvikas/n8n-summarize-workflow) | Automated content summarization workflow. | n8n, AI |
 
 ---
 
